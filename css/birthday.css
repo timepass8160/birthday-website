@@ -1,0 +1,84 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    font-family: 'Poppins', sans-serif;
+    background: linear-gradient(135deg, #ff758c, #ff7eb3);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #fff;
+}
+
+/* Main card */
+.card {
+    background: rgba(255, 255, 255, 0.18);
+    backdrop-filter: blur(14px);
+    padding: 42px 34px;
+    border-radius: 28px;
+    text-align: center;
+    max-width: 440px;
+    width: 90%;
+    box-shadow:
+            0 30px 60px rgba(0,0,0,0.25),
+            0 0 60px rgba(255, 180, 200, 0.25);
+}
+
+/* Title */
+.card h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: 2.7rem;
+    margin-bottom: 26px;
+}
+
+/* Message text */
+#message {
+    font-size: 1.15rem;
+    line-height: 1.75;
+    margin-bottom: 26px;
+    white-space: pre-line;
+}
+
+/* Soft personal line (whisper effect) */
+.final-line {
+    font-size: 1.05rem;
+    opacity: 0.9;
+    margin-top: 22px;
+    margin-bottom: 34px;
+}
+
+/* Next button */
+.next-btn {
+    background: #fff;
+    color: #ff5f8f;
+    border: none;
+    padding: 14px 36px;
+    border-radius: 999px;
+    font-size: 1rem;
+    cursor: pointer;
+    box-shadow: 0 14px 30px rgba(0,0,0,0.2);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.next-btn:hover {
+    transform: translateY(-2px) scale(1.05);
+    box-shadow: 0 22px 45px rgba(0,0,0,0.28);
+}
+
+/* Music toggle (same everywhere) */
+.music-toggle {
+    position: fixed;
+    top: 20px;
+    right: 20px;
+    background: rgba(255,255,255,0.3);
+    border: none;
+    backdrop-filter: blur(8px);
+    padding: 10px 14px;
+    border-radius: 50%;
+    font-size: 1.1rem;
+    cursor: pointer;
+}
